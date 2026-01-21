@@ -1,16 +1,34 @@
-# React + Vite
+# 📝 React To-Do List App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and beginner-friendly **To-Do List application** built using **React + Vite**.  
+This app allows users to manage daily tasks efficiently by adding, completing, and deleting tasks.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- ➕ Add new tasks
+- ✅ Mark tasks as completed
+- ❌ Delete tasks
+- ⚡ Fast development with Vite
+- 🎯 Clean and simple user interface
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+- React
+- Vite
+- JavaScript (ES6)
+- CSS
+- ESLint
 
-## Expanding the ESLint configuration
+## 📁 Project Structure
+todo_list/
+├── src/
+│ ├── App.jsx # Main React component
+│ ├── App.css # Application styling
+│ └── main.jsx # Entry point
+├── index.html # HTML template
+├── package.json # Project dependencies & scripts
+├── package-lock.json # Dependency lock file
+├── vite.config.js # Vite configuration
+├── eslint.config.js # ESLint configuration
+└── README.md # Project documentation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
